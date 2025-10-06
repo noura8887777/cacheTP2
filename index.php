@@ -9,7 +9,7 @@
     <?php
     
     // constant in php
-   define('name','noura');
+   define('name','sara');
     ?>
     <h1>Hi! <?php echo name ?></h1>
     <h1><?php  echo 'hollo word'?></h1>
