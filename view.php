@@ -53,7 +53,7 @@ $cache = file_exists($file) ? json_decode(file_get_contents($file), true) : [];
         <input type="text" name="ttl" id="ttl" class="form-control">
     </div>
     <button type="submit" class="btn btn-primary">Submit</button>
-   <button type="button" class="btn btn-outline-warning" value="method_update">modifier</button>
+   <!-- <button type="button" class="btn btn-outline-warning" value="method_update">modifier</button> -->
 </form>
 </body>
 </html>
